@@ -1,0 +1,129 @@
+.page {
+  max-width: 1000px;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.header p {
+  color: var(--color-text-muted);
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.loading {
+  color: var(--color-text-muted);
+  padding: 2rem;
+}
+
+.selector {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.selector label {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.select {
+  padding: 0.5rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  font-size: 1rem;
+  min-width: 200px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.card h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.statsList {
+  list-style: none;
+}
+
+.statsList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.95rem;
+}
+
+.statsList li:last-child {
+  border-bottom: none;
+}
+
+.statsList span {
+  color: var(--color-text-muted);
+}
+
+.statsList strong {
+  color: var(--color-primary);
+}
+
+.noData {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.awardsCard {
+  grid-column: 1 / -1;
+  max-width: 400px;
+}
+
+.awardsList {
+  list-style: none;
+}
+
+.awardsList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.awardsList li:last-child {
+  border-bottom: none;
+}
+
+.awardTitle {
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+.awardDate {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
